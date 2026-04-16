@@ -1,0 +1,117 @@
+.ventana-principal {
+    width: 550px;
+    background-color: #f0f8ff;
+    border: 1px solid #000;
+    margin: 50px auto;
+    font-family: Arial, sans-serif;
+    box-shadow: 5px 5px 0px rgba(0, 0, 0, 0.1);
+}
+
+.barra-titulo-negro {
+    background: black;
+    color: white;
+    font-size: 11px;
+    padding: 3px 10px;
+    font-weight: bold;
+}
+
+.titulo-gradiente-azul {
+    background: linear-gradient(to bottom, #4a8bc2, #163a5d);
+    color: white;
+    text-align: center;
+    padding: 12px;
+    font-weight: bold;
+    border-bottom: 2px solid white;
+}
+
+.caja-blanca-contenido {
+    padding: 20px;
+    background-color: white;
+}
+
+.recuadro-gris-redondeado {
+    border: 1px solid #999;
+    border-radius: 8px;
+    padding: 30px 15px;
+    position: relative;
+}
+
+.linea-entrada {
+    display: flex;
+    margin-bottom: 15px;
+}
+
+.etiqueta-oscura {
+    width: 100px;
+    color: #1a4d80;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.selector-simulado {
+    flex: 1;
+    position: relative;
+}
+
+.caja-mostrar-select {
+    border: 1px solid #777;
+    padding: 2px 5px;
+    font-size: 12px;
+    background: white;
+    display: flex;
+    justify-content: space-between;
+}
+
+.flecha-abajo {
+    margin-left: 10px;
+}
+
+.opciones-lista-desplegada {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    border: 1px solid black;
+    position: absolute;
+    width: 100%;
+    background: white;
+    z-index: 10;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.opciones-lista-desplegada li {
+    padding: 2px 5px;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.opcion-seleccionada-azul {
+    background-color: #3498db;
+    color: white;
+}
+
+.opciones-lista-desplegada li:hover {
+    background-color: #e0e0e0;
+}
+
+.zona-vacia {
+    flex: 1;
+    height: 20px;
+    border: 1px solid #ddd;
+    background-color: #f9f9f9;
+}
+
+.zona-botones-final {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.boton-aceptar-azul {
+    background: linear-gradient(to bottom, #4a8bc2, #163a5d);
+    color: white;
+    border: 1px solid black;
+    padding: 3px 35px;
+    font-weight: bold;
+    cursor: pointer;
+}

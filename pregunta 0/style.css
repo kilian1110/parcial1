@@ -1,0 +1,75 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff;
+    color: #222222;
+}
+
+.caja-grande {
+    width: 540px;
+    background-color: #f5f5f5;
+    border: 2px solid #333333;
+    margin: 40px auto;
+}
+
+.barra-titulo {
+    background-color: #222222;
+    color: white;
+    padding: 4px 8px;
+    font-size: 12px;
+}
+
+.azul-encabezado {
+    background: linear-gradient(to bottom, #57a1d8, #1d3f6d);
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+.azul-encabezado h1 {
+    margin: 0;
+    font-size: 18px;
+}
+
+.formulario-simple {
+    padding: 14px;
+}
+
+.fila {
+    display: flex;
+    margin-bottom: 8px;
+}
+
+.fila label {
+    width: 160px;
+    color: #2a4a7d;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.input-fijo,
+.menu-opciones {
+    flex: 1;
+    border: 1px solid #888888;
+    padding: 3px;
+}
+
+.especial-azul {
+    border: 2px solid #217dbb;
+}
+
+.botones-fin {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.boton-grande {
+    background: linear-gradient(to bottom, #4e86c5, #15345a);
+    color: white;
+    border: 1px solid #111111;
+    padding: 5px 18px;
+    font-weight: bold;
+}
